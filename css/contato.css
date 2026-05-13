@@ -1,0 +1,155 @@
+ *{
+            font-family: "Inter", sans-serif;
+        }
+
+        body{
+            background: #f4f6f9;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            background: #111827 !important;
+            padding: 18px 0;
+        }
+
+        .navbar-brand{
+            font-size: 1.7rem;
+            letter-spacing: 1px;
+        }
+
+        .nav-link{
+            color: #d1d5db !important;
+            margin-left: 10px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover{
+            color: #facc15 !important;
+        }
+
+        .nav-link.active{
+            color: #facc15 !important;
+            font-weight: 600;
+        }
+
+        /* HERO */
+        .hero{
+            background:
+                linear-gradient(rgba(0,0,0,0.7),
+                rgba(0,0,0,0.7)),
+                url('img/construcao.jpg');
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+
+            padding: 100px 20px;
+
+            text-align: center;
+        }
+
+        .hero h1{
+            font-size: 3rem;
+            font-weight: 800;
+        }
+
+        .hero p{
+            max-width: 700px;
+            margin: 20px auto 0;
+            color: #d1d5db;
+            font-size: 1.1rem;
+        }
+
+        /* CARD FORM */
+        .card-formulario{
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+
+        .formulario-info{
+            background: #111827;
+            color: white;
+            padding: 50px;
+            height: 100%;
+        }
+
+        .formulario-info h2{
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .info-item{
+            margin-top: 25px;
+        }
+
+        .info-item h5{
+            color: #facc15;
+            font-weight: 600;
+        }
+
+        .formulario-conteudo{
+            padding: 50px;
+        }
+
+        .form-control,
+        .form-select{
+            height: 55px;
+            border-radius: 12px;
+            border: 1px solid #d1d5db;
+        }
+
+        textarea.form-control{
+            height: 140px;
+            resize: none;
+        }
+
+        .form-control:focus,
+        .form-select:focus{
+            border-color: #facc15;
+            box-shadow: 0 0 0 0.2rem rgba(250,204,21,0.25);
+        }
+
+        .btn-enviar{
+            background: #facc15;
+            border: none;
+            color: #111827;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn-enviar:hover{
+            background: #eab308;
+            transform: translateY(-2px);
+        }
+
+        /* FOOTER */
+        footer{
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 80px;
+        }
+
+        /* RESPONSIVO */
+        @media(max-width: 991px){
+
+            .formulario-info{
+                padding: 35px;
+            }
+
+            .formulario-conteudo{
+                padding: 35px;
+            }
+
+            .hero h1{
+                font-size: 2.3rem;
+            }
+
+        }
